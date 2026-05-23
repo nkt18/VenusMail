@@ -1,0 +1,38 @@
+# ── Build output ──────────────────────────────────────────
+build/
+out/
+*.exe
+*.out
+*.app
+
+# ── CMake generated files ──────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# ── Secret keys — CRITICAL ─────────────────────────────────
+.env
+
+# ── VS Code settings ───────────────────────────────────────
+.vscode/
+
+# ── OS junk files ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Compiled object files ──────────────────────────────────
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# ── Log files ──────────────────────────────────────────────
+*.log
+logs/
